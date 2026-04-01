@@ -1,0 +1,73 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+card/
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# ── Data files (too large for git) ───────────────────────────────────────────
+data/raw/
+data/processed/
+
+# ── Model checkpoints (large binary files) ───────────────────────────────────
+models/*.pth
+
+# ── Auto-test outputs ─────────────────────────────────────────────────────────
+results/auto_test/screenshots/
+results/auto_test/predictions_log.csv
+results/auto_test/errors_log.csv
+results/auto_test/run.log
+results/auto_test/report.html
+
+# Keep summary CSVs (small, useful to track)
+!results/auto_test/summary_report.csv
+!results/auto_test/daily_report.csv
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.csv
+!results/auto_test/summary_report.csv
+!results/auto_test/daily_report.csv
+*.png
+*.jpg
